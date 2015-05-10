@@ -58,7 +58,7 @@ at <a href='http://heron-mc.org'>http://heron-mc.org</a>.<br>
 <h2>Get Involved</h2>
 This is an open source project, and its source code is hosted here, at Google Code, making contribution very easy. Besides contributing source code, getting involved with can also be effected by submitting a bug you’ve encountered or asking for a feature you’d like to have. You can start by signing up with our group at <a href='http://groups.google.com/group/geoext-viewer-devel'>http://groups.google.com/group/geoext-viewer-devel</a>. For coding we use the Airbnb JavaScript Style Guide: <a href='https://github.com/airbnb/javascript'>https://github.com/airbnb/javascript</a>, with the exception of 4-space indentation i.s.o. 2.<br>
 <br>
-See more details and ways to contribute in Contributing.<br>
+See more details and ways to contribute in .<br>
 <br>
 <h2>Goals</h2>
 The main goal of this project is to make it easy to create web mapping clients like<br>
