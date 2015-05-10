@@ -20,11 +20,10 @@ We'd love to hear suggestions for improvement, new features and/or specific prob
 concerns you have.
 
 We use the issue list extensively for enhancements, bugs and even patches:
-https://code.google.com/p/geoext-viewer/issues/list
+https://github.com/heron-mc/heron-mc/issues
 Here's a quick list of things to consider:
 
-Please search for your issue before filing it, many bugs and improvements may already have been reported. There's even advanced search:
-https://code.google.com/p/geoext-viewer/issues/advsearch
+Please search for your issue before filing it, many bugs and improvements may already have been reported. 
 
 To report a bug:
 
@@ -80,7 +79,7 @@ For questions and support type-issues:
 
 Translations are managed currently under
 
-https://code.google.com/p/geoext-viewer/source/browse/#svn%2Ftrunk%2Fheron%2Flib%2Fi18n
+https://github.com/heron-mc/heron-mc/tree/master/heron/lib/i18n
 
 You may want to add a new translation or enhance existing ones. You may send a file
 to the mailing list or better:
@@ -90,20 +89,20 @@ to the mailing list or better:
 
 ## Contributing Documentation ##
 
-Documentation is maintained as a series of [Sphinx Files](https://code.google.com/p/geoext-viewer/source/browse/#svn%2Ftrunk%2Fdocsrc). The API reference and examples documention is generated
+Documentation is maintained as a series of [Sphinx Files](https://github.com/heron-mc/heron-mc/tree/master/docsrc). The API reference and examples documention is generated
 from the code itself.
 
 ## Becoming Code Committer ##
 
-Heron uses Subversion (we may move to Git at some point), so in order
-to contribute code the most direct way is to become a committer.
+Heron uses GitHub, so in order
+to contribute code the most direct way is to clone the repository, make your changes and issue a Pull Request (PR). Very regular committers may commit directly to the master branch.
 We have a more or less formal process for this.
 
-  * ask on the mailing list to become a committer
+  * ask on the mailing list to become a master branch committer
   * preferably provide a link to JavaScript code you have written
   * when all existing committers agree you're in!
 
-You can offcourse always submit Subversion patches (see issue reporting above and translations).
+You can offcourse always submit GitHub Pull Requests (see issue reporting above and translations).
 
 ## Javascript ##
 
