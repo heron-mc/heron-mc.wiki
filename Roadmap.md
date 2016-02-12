@@ -1,4 +1,7 @@
-This is the Roadmap including all history. In each Heron MC release a set of issues (bugs/features) implemented for that release is included. In GitHub a release is associated with a Milestone. A Milestone is a set of issues implemented/resolved (closed) for that Milestone.
+This is the Roadmap including all history. 
+The file [CHANGES.md](https://github.com/heron-mc/heron-mc/blob/master/CHANGES.md) is a copy of the [roadmap in the Wiki](https://github.com/heron-mc/heron-mc/wiki/Roadmap).
+
+In each Heron MC release a set of issues (bugs/features) implemented for that release is included. In GitHub a release is associated with a Milestone. A Milestone is a set of issues implemented/resolved (closed) for that Milestone.
 
 # Unplanned Issues #
 "Unplanned" means these issues have been identified and recognized but not yet assigned to a Milestone/release.
@@ -24,7 +27,7 @@ Spatial thanks:
 
 And offcourse thanks to all other contributors!
 
-## Release 1.0.5 -  Dec 12, 2014 LATEST VERSION ##
+## Release 1.0.5 -  Dec 12, 2014 ##
 
 Developed for PDOK:
 
