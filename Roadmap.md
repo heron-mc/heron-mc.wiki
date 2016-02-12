@@ -1,10 +1,7 @@
-This is the Roadmap including all history. In each Heron MC release a set of issues (bugs/features) implemented for that release is included.
-
-# Planned Issues #
-T.b.d.
+This is the Roadmap including all history. In each Heron MC release a set of issues (bugs/features) implemented for that release is included. In GitHub a release is associated with a Milestone. A Milestone is a set of issues implemented/resolved (closed) for that Milestone.
 
 # Unplanned Issues #
-"Unplanned" means these issues have been identified and recognized but not yet assigned to a release.
+"Unplanned" means these issues have been identified and recognized but not yet assigned to a Milestone/release.
 
 Basically this is the full feature list at
 https://github.com/heron-mc/heron-mc/issues?q=no%3Amilestone+is%3Aissue+is%3Aopen
@@ -12,21 +9,18 @@ i.e. the features without Milestones attached.
 
 # Releases #
 ## Release 1.0.7 -  UPCOMING VERSION ##
+[issues within the Milestone for this release.](https://github.com/heron-mc/heron-mc/issues?utf8=%E2%9C%93&q=milestone%3ARelease-1.0.7+)
 
-## Release 1.0.6 -  February 12, 2016 LATEST VERSION ##
+## Release 1.0.6 -  February 12, 2016 ##
+
+This is the first Heron release after the migration from Google Code to GitHub. Starting this release GH Milestones will be used to assemble and identify issues for a release. This is also better automated.
 
 See the [issues within the Milestone for this release.](https://github.com/heron-mc/heron-mc/issues?utf8=%E2%9C%93&q=milestone%3ARelease-1.0.6+).
 
-  * [issue #295](https://github.com/heron-mc/heron-mc/issues/295)	Vector styling - labels and labeling with drawing
-  * [issue #314](https://github.com/heron-mc/heron-mc/issues/314)	No projection transformation in FeatureGridPanel zoom on result row
-  * [issue #337](https://github.com/heron-mc/heron-mc/issues/337) 	OLeditor - IE8 problem + CSS OLE enhancements
-  * [issue #348](https://github.com/heron-mc/heron-mc/issues/348) - Enhancement -	Integration of GXP Viewer/Composer and other ready-apps into Heron core
-  * [issue #399](https://github.com/heron-mc/heron-mc/issues/399)	- Bug - OLEditor in IE8 - exception when unloading OLEditor
+Spatial thanks:
 
-Developed by/for  Warwickshire County Council:
-
-  * [issue #233](https://github.com/heron-mc/heron-mc/issues/233)	- Enhancement - Streetview semi-integration (to 1.0.5?) ??
-  * [issue #324](https://github.com/heron-mc/heron-mc/issues/324)	- Enhancement - Implement Catalogue into Heron
+* SkyGeo via Marco Duiker sponsored the work on the WSGI version of heron.cgi via PR #433
+* Gasunie sponsored completion of the Catalog widget via issue #324
 
 ## Release 1.0.5 -  Dec 12, 2014 LATEST VERSION ##
 
