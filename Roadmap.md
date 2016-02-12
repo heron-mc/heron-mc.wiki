@@ -7,30 +7,8 @@ T.b.d.
 "Unplanned" means these issues have been identified and recognized but not yet assigned to a release.
 
 Basically this is the full feature list at
-https://github.com/heron-mc/heron-mc/issues
-minus the features with Milestones attached.
-
-  * [issue #9](https://github.com/heron-mc/heron-mc/issues/9) - Enhancement - Zoom to layer extent
-  * [issue #14](https://github.com/heron-mc/heron-mc/issues/14) - Enhancement - Save features
-  * [issue #17](https://github.com/heron-mc/heron-mc/issues/17) - Enhancement  - Allow user to add own WMS URL
-  * [issue #67](https://github.com/heron-mc/heron-mc/issues/67)  - Enhancement - Use post-commit hook to generate and deploy Heron unstable
-  * [issue #38](https://github.com/heron-mc/heron-mc/issues/38) - Defect - Geoportal example loading layers when started in other mode then map   - Performance
-  * [issue #53](https://github.com/heron-mc/heron-mc/issues/53) - Defect - Scrollbars missing in Layerspanel (IE only)
-  * [issue #116](https://github.com/heron-mc/heron-mc/issues/116) - Defect -  Comboboxes don't layout correctly when initally invisible
-  * [issue #124](https://github.com/heron-mc/heron-mc/issues/124) - Enhancement - Configurable content (widgets) for MapPanel bottom bar
-  * [issue #233](https://github.com/heron-mc/heron-mc/issues/233)  -Enhancement -	Streetview semi-integration
-  * [issue #165](https://github.com/heron-mc/heron-mc/issues/165) 	Can't query if any non queryable layers active
-  * [issue #173](https://github.com/heron-mc/heron-mc/issues/173) -	Make Heron patch for GFI/Grid from ESRI-WMS
-  * [issue #222](https://github.com/heron-mc/heron-mc/issues/222)	  - Defect -  	Query builder makes un-needed DescribeFeatureType query
-  * [issue #223](https://github.com/heron-mc/heron-mc/issues/223)	  - Defect -   Query builder (for 0.74)
-  * [issue #251](https://github.com/heron-mc/heron-mc/issues/251) -Enhancement - Reorganize and bundle all CSS files
-
-Development for Provincie Drenthe
-  * [issue # 99](https://github.com/heron-mc/heron-mc/issues/99) - 	 Enhancement	- Indentify Window configurable
-  * [issue #100](https://github.com/heron-mc/heron-mc/issues/100)	 -  Enhancement	- Overview Map
-  * [issue #101](https://github.com/heron-mc/heron-mc/issues/101) - 	 Enhancement	- Meta information of a dataset
-  * [issue #102](https://github.com/heron-mc/heron-mc/issues/102) - 	 Enhancement	- Place new points, lines or polygons
-  * [issue #103](https://github.com/heron-mc/heron-mc/issues/103) - 	 Enhancement	- Legend configuration
+https://github.com/heron-mc/heron-mc/issues?q=no%3Amilestone+is%3Aissue+is%3Aopen
+i.e. the features without Milestones attached.
 
 # Releases #
 ## Release 1.0.7 -  UPCOMING VERSION ##
