@@ -19,8 +19,8 @@ See the [issues within the Milestone for this release.](https://github.com/heron
 
 Spatial thanks:
 
-* SkyGeo via Marco Duiker sponsored the work on the WSGI version of heron.cgi via Pull Request [#433]
-* Gasunie sponsored completion of the Catalog widget via [issue #324]
+* SkyGeo via Marco Duiker sponsored the work on the WSGI version of heron.cgi via Pull Request [issue #433](https://github.com/heron-mc/heron-mc/issues/433)
+* Gasunie sponsored completion of the Catalog widget via [issue #324](https://github.com/heron-mc/heron-mc/issues/324)
 
 And offcourse thanks to all other contributers!
 
