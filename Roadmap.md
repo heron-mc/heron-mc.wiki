@@ -33,8 +33,11 @@ Development for Provincie Drenthe
   * [issue #103](https://github.com/heron-mc/heron-mc/issues/103) - 	 Enhancement	- Legend configuration
 
 # Releases #
+## Release 1.0.7 -  UPCOMING VERSION ##
 
-## Release 1.0.6 -  Unscheduled,  UPCOMING VERSION ##
+## Release 1.0.6 -  February 12, 2016 LATEST VERSION ##
+
+See the [issues within the Milestone for this release.](https://github.com/heron-mc/heron-mc/issues?utf8=%E2%9C%93&q=milestone%3ARelease-1.0.6+).
 
   * [issue #295](https://github.com/heron-mc/heron-mc/issues/295)	Vector styling - labels and labeling with drawing
   * [issue #314](https://github.com/heron-mc/heron-mc/issues/314)	No projection transformation in FeatureGridPanel zoom on result row
