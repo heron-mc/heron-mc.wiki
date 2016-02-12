@@ -22,7 +22,7 @@ Spatial thanks:
 * SkyGeo via Marco Duiker sponsored the work on the WSGI version of heron.cgi via Pull Request [issue #433](https://github.com/heron-mc/heron-mc/issues/433)
 * Gasunie sponsored completion of the Catalog widget via [issue #324](https://github.com/heron-mc/heron-mc/issues/324)
 
-And offcourse thanks to all other contributers!
+And offcourse thanks to all other contributors!
 
 ## Release 1.0.5 -  Dec 12, 2014 LATEST VERSION ##
 
